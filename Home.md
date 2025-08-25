@@ -4,7 +4,7 @@ Mobibot is a Twitch bot that provides **information and stats about Minecraft sp
 
 ---
 
-## Subscribing to the Bot
+## Linking Mobibot to your channel/account
 
 You can join or leave **inside any Twitch channel's chat** that currently uses Mobibot.  
 
