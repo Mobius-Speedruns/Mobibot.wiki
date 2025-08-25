@@ -12,9 +12,9 @@ Mobibot is actively used at: [**mobiusspeedruns**](https://www.twitch.tv/mobiuss
 
 | Command | Description |
 |---------|-------------|
-| `!subscribe <minecraft_username>` | Subscribes Mobibot to your channel and associates it with the provided Minecraft username. |
+| `!join <minecraft_username>` | Mobibot joins your channel and associates it with the provided Minecraft username. |
 | `!link <minecraft_username>` | Updates or adds the association between your Twitch account and Minecraft username. |
-| `!unsubscribe` | Removes Mobibot from your channel entirely. |
+| `!leave` | Removes Mobibot from your channel entirely. |
 | `!unlink` | Removes the association between Twitch and Minecraft username. **Mobibot will remain in your channel.** |
 
 ---
@@ -25,7 +25,7 @@ Mobibot commands have **two modes of usage**:
 
 1. **`!`** – Uses the **current streamer’s Minecraft username** for the command.  
 2. **`+ <minecraft_username>`** – Uses the Minecraft username you provide.  
-   * If no username is provided, Mobibot will attempt to find your associated Minecraft username (if you’ve subscribed).
+   * If no username is provided, Mobibot will attempt to find your associated Minecraft username (if you’ve linked your account).
 
 ---
 
@@ -53,6 +53,7 @@ Commands can be used with either `!` or `+`.
 | `!lastfinish` | Returns the last run of the runner that was completed. |
 | `!lastcompletion` | Returns the last run of the runner that was completed. |
 | `!resets` | Returns the total number of resets of the runner. |
+| `!seedwave` | Fetchs the current seedwave. |
 
 ### MCSR Ranked Commands
 
