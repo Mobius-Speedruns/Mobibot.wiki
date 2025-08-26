@@ -63,6 +63,7 @@ Commands can be used with either `!` or `+`.
 | `!lastmatch` | Returns the last MCSR Ranked game played by the runner. |
 | `!winrate` | Returns the overall winrate and winrate per seed type of the runner. |
 | `!record <player1> <player2>` | Returns vs record of player1 against player2. |
+| `!average` | Returns the overall completion average and average per seed type of the runner. |
 
 ---
 
