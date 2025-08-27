@@ -4,6 +4,15 @@ Mobibot is a Twitch bot that provides **information and stats about Minecraft sp
 
 ---
 
+## Quickstart
+Use the following to link your minecraft username to your twitch name.
+
+`!link <your_minecraft_username>`
+
+Use join if you want the bot to join your twitch channel.
+
+`!join <your_minecraft_username>`
+
 ## Linking Mobibot to your channel/account
 
 You can join or leave **inside any Twitch channel's chat** that currently uses Mobibot.  
