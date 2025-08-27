@@ -13,9 +13,9 @@ Mobibot is actively used at: [**mobiusspeedruns**](https://www.twitch.tv/mobiuss
 | Command | Description |
 |---------|-------------|
 | `!join <minecraft_username>` | Mobibot joins your channel and associates it with the provided Minecraft username. |
-| `!link <minecraft_username>` | Updates or adds the association between your Twitch account and Minecraft username. |
 | `!leave` | Removes Mobibot from your channel entirely. |
-| `!unlink` | Removes the association between Twitch and Minecraft username. **Mobibot will remain in your channel.** |
+| `!link <minecraft_username>` | Updates or adds the association between your Twitch account and Minecraft username. |
+| `!unlink` | Removes the association between Twitch and Minecraft username. |
 
 ---
 
