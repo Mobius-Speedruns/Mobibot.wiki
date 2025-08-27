@@ -57,14 +57,14 @@ Commands can be used with either `!` or `+`.
 
 ### MCSR Ranked Commands
 
-| Command | Description |
-|---------|-------------|
-| `!elo` | Returns the current MCSR Ranked elo of the runner. |
-| `!lastmatch` | Returns the last MCSR Ranked game played by the runner. |
-| `!winrate` | Returns the overall winrate and winrate per seed type of the runner. |
-| `!record <player1> <player2>` | Returns vs record of player1 against player2. |
-| `!average` | Returns the overall completion average and average per seed type of the runner. |
-| `!leaderboard` | Returns the current leaderboard for the season. |
+| Command | Description | Example |
+|---------|-------------|---------|
+| `+elo <player> <season>` | Returns the current MCSR Ranked elo of the runner. | +elo Inverted_Mobius, +elo Inverted_Mobius 8 |
+| `+lastmatch <player> <season>` | Returns the last MCSR Ranked game played by the runner. | +lastmatch Inverted_Mobius, +lastmatch Inverted_Mobius 8 |
+| `+record <player1> <player2> <season>` | Returns vs record of player1 against player2. | +record Inverted_Mobius Infume |
+| `+winrate <player> <season>` | Returns the overall winrate and winrate per seed type of the runner. | +winrate Inverted_Mobius |
+| `+average <player> <season>` | Returns the overall completion average and average per seed type of the runner. | +record Inverted_Mobius Infume |
+| `+leaderboard <season>` | Returns the current leaderboard for the season. | +leaderboard 8, +lb 9 |
 
 ---
 
