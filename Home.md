@@ -51,6 +51,7 @@ Commands can be used with either `!` or `+`.
 |---------|-------------|
 | `!session` | Returns the session stats of the runner. |
 | `!pb` | Returns the personal best time in RSG for the runner. |
+| `!wasted` | Returns the total time wasted during a the session. |
 | `!lastpace` | Returns the last pace of the runner. |
 | `!lastnether` | Returns the last run of the runner that reached the Nether. |
 | `!lastenter` | Returns the last run of the runner that reached the Nether. |
